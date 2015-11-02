@@ -61,7 +61,7 @@ git push origin master
 # -d, --defaultless   - Skips applying default templates to target debian directory
 
 DEBFULLNAME="Randy Baumgarte" \
-dh_make --createorig --packagename nixnote2_2.0-beta4 \
+dh_make --createorig --packagename nixnote2_2.0-beta \
 --indep --copyright gpl2 \
 --email randy@fbn.cx
 
