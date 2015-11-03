@@ -1,5 +1,7 @@
 This page documents the steps for creating the debian control files required for the packaging launchpad packaging process (as well, presumably, as any other debian package creation mechanism).
 
+NB: perhaps we need to revisit these to use pbuilder for a clean chroot, so that all the dependencies can easily be removed once compiling is complete.
+
 These have been tested on Lubuntu 15.04
 
 ```
