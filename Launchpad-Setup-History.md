@@ -1,3 +1,5 @@
+Here we give a historical trace of how the NixNote project was set up in Launchpad to deliver automated builds for Ubuntu and its derivatives.
+
 ## Before you start
 
 These instructions assume you have already
@@ -25,8 +27,12 @@ _Note: Many of the "Create Xxxxx" options in Launchpad use generic URLs, rather 
 
 Under the team...
  
-* Create ('activate') a PPA
-    * Name: nixnote2-daily
+* Create ('activate') a new PPA
+    * https://launchpad.net/~nixnote/+activate-ppa
+    * URL: nixnote2-daily
+        * automatically postpended to http://ppa.launchpad.net/nixnote/
+    * Display name: NixNote2 daily builds
+    * Description: NixNote2 binaries built from the code at the head stored in GitHub. Project is published under OSI Approved GPLv2 license.
 
 ### Project
 
@@ -39,6 +45,24 @@ Under the team...
     * Homepage: https://github.com/baumgarr/Nixnote2
     * Licenses: GNU GPL v2
     * Maintainer: nixnote
+
+### Set up Code Branches under Project
+
+#### head (or trunk) 
+
+* New Import
+    * https://code.launchpad.net/nixnote2/+new-import
+    * Owner: nixnote
+    * Branch Name: baumgarr_head
+    * Type: Git 
+    * URL: https://github.com/baumgarr/Nixnote2.git
+    * Request Import 
+
+* Ensure this is the main trunk branch
+    * https://launchpad.net/nixnote2/trunk/+setbranch
+    * Branch: ~nixnote/nixnote2/baumgarr_head
+    * Update
+
 
 ### Branch
 
@@ -53,5 +77,31 @@ Under the team...
     * Request Import
 
 
+### Set up Code Branches under packaging
 
-  
+* Add new GitHub repo with just the packaging control file(s)
+    * https://github.com/artmg/nixnote2-packaging/
+
+* Went into Code settings
+    * https://code.launchpad.net/nixnote2/+configure-code
+    * Import branch
+    * Name: packaging
+    * Owner: nixnote
+    * URL: https://github.com/artmg/nixnote2-packaging.git
+    * Type: Git 
+
+### create Recipe
+
+After a few minutes, check the import logs
+
+* **New Recipe** (under newly imported branch)
+    * https://code.launchpad.net/~nixnote/nixnote2/baumgarr_head/+new-recipe
+    * Name: nixnote2-daily
+    * Description: Recipe to build nixnote2, using package_scripts/deb as the debian directory containing the DSC control file
+    * Owner: nixnote
+    * Built Daily: Yes
+    * PPA: NixNote2 daily builds
+    * Distros: Wily / Vivid
+    * Recipe Text: see [the nixnote recipe page](https://github.com/artmg/nixnote2-packaging/wiki/Launchpad-Recipes]) to know what recipe(s) we currently use
+
+After an hour or so (?), check the build logs
