@@ -16,7 +16,7 @@ This is an example of what you might be offered when you first create a recipe. 
 
 #### nixnote2-daily ####
 ```
-# bzr-builder format 0.3 deb-version {debupstream}-0~{revno}
+# bzr-builder format 0.3 deb-version {debversion}-0+{revno}+{revno:packaging}+{time}
 lp:nixnote2
 merge packaging lp:~nixnote/nixnote2/packaging
 ```
