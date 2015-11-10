@@ -31,6 +31,8 @@ You'll need to execute qmake to prepare the project for building."
 
 When the source code was at SourceForge some ubuntu PPAs published packages for nixnote...
 
-* 
-* 
+* https://launchpad.net/~vincent-c/+archive/ubuntu/nevernote/
+* https://launchpad.net/~miurahr/+archive/ubuntu/nixnote2/
+* https://launchpad.net/~matsubara/+archive/ubuntu/nixnote/
+
 
