@@ -82,6 +82,11 @@ Our requirements for the Version Logic:
 * move to format 0.4 to allow {git-commit} (if it shows upstream) and simpler {revdate}
 * can we loose superflous -0 ?
 
+##### daily versus stable
+
+Daily builds are simply one day after the other. Therefore I'm not sure that major OR minor version (or even alpha beta etc) is relevant!
+
+Stable builds should be versioned as per developer release tags, for example https://github.com/baumgarr/nixnote2/tree/v2.0-beta7 
 
 ## Troubleshooting ##
 
@@ -111,9 +116,11 @@ IGNORE: it would appear that you may safely ignore the following message in the 
     * mentions pros and cons of debian INSIDE main source versus OUTSIDE in SEPARATE source repo
     * also has recommendations for tracking Ubuntu versions and using Apport crash debug reporting
     * for dailies uses "deb-version {debupstream}~bzr{revno}"
-* look for Keepass2 announcement of PPA available
+    * see also the [Novacut release process](https://wiki.ubuntu.com/Novacut/ReleaseProcess) with build categories defined 
 * [Getting started with Launchpad](https://help.launchpad.net/Packaging/SourceBuilds/GettingStarted)
 * [dev chat on setting up PPAs](https://wiki.ubuntu.com/MeetingLogs/devweek1103/GettingStartedWithDailyBuildsInLaunchpad)
 * [a simple packaging PPA](https://www.ebower.com/docs/ubuntu-ppa/)
 * **this is a [more detailed packaging PPA](http://www.stellarium.org/wiki/index.php/Creating_a_Ubuntu_PPA_package)**
+* (what is there of use in ?) the [Keepass2 announcement](http://sourceforge.net/p/keepass/discussion/329220/thread/17d1bd26/) of [PPA]([https://launchpad.net/ubuntu/+source/keepass2]) available
+* How [GRASS defines their PPAs](https://grasswiki.osgeo.org/wiki/Ubuntu_Packaging#GRASS_PPA_Packages), with build definitions and recipes, and the procedure for coding and testing package changes
 
