@@ -56,6 +56,8 @@ merge packaging lp:~nixnote/nixnote2/packaging
 
 ### Version Logic ###
 
+The main justification for versioning should come from a new page on the rationale behind different versions, perhaps a _"Release Policy"_.
+
 #### Requirements
 
 Our requirements for the Version Logic:
