@@ -54,7 +54,7 @@ Under the team...
     * https://code.launchpad.net/nixnote2/+new-import
     * Owner: nixnote
     * Branch Name: baumgarr_head
-    * Type: Git 
+    * Type: Git _(see note below on [Target-version-control-system] = Git)_
     * URL: https://github.com/baumgarr/Nixnote2.git
     * Request Import 
 
@@ -62,6 +62,26 @@ Under the team...
     * https://launchpad.net/nixnote2/trunk/+setbranch
     * Branch: ~nixnote/nixnote2/baumgarr_head
     * Update
+
+
+#### Target version control system
+
+Since October 2016, Launchpad supports importing git code directly into Git mirrors, rather than converting them into Bzr. Aside from other advantages, this mitigates the [issue importing gpgsig commits](https://github.com/artmg/nixnote2-packaging/issues/20).
+
+When setting up new imports of code projects from Git, you should now check the option 
+
+`Target version control system = Git`
+
+See [Launchpad Git Mirroring documentation](https://help.launchpad.net/Code/Git#Mirroring_repositories_from_other_sites) for more information.
+
+##### Converting Bzr imports to Git Mirrors
+
+* See [Converting from Bazaar to Git](https://help.launchpad.net/Code/Git#Converting_from_Bazaar_to_Git).
+* Don't forget to clean your bzr import settings from old setup or you couldn't set a recipe for git code even if it's there.
+
+See also:
+* how to build [Launchpad Git Recipes](https://help.launchpad.net/Packaging/SourceBuilds/Recipes)
+* [bug 1084403 explaining the issue](https://bugs.launchpad.net/ubuntu/+source/bzr-git/+bug/1084403)
 
 
 ### Branch
