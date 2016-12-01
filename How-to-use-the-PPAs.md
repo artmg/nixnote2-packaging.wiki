@@ -11,6 +11,15 @@ sudo apt-get update
 sudo apt-get install nixnote2
 ```
 
+### update manually to the latest version
+```
+sudo apt-get update
+sudo apt-get install nixnote2
+# check internal version number
+dpkg -s nixnote2 | grep Version
+```
+then check Help / About to see the friendly version number.
+
 ## diagnostics
 
 You shouldn't need to do this, but just in case things don't work out with installing from the PPAs, you can try:
