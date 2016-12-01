@@ -20,4 +20,4 @@ Here are the main pages in this nixnote2-packaging wiki...
 ## About the NixNote2 project
 
 * [Background on the main NixNote2 project](https://github.com/artmg/nixnote2-packaging/wiki/Background-on-main-project)
-
+* [@hosiet](https://github.com/hosiet) has been working hard to get nixnote2 accepted as a candidate package in **debian**, meaning that it would eventually become available directly in ubuntu repos and many others too. At that stage these daily builds will be needed by a lot less people. In the mean time check out [the code for that project's debian files](https://anonscm.debian.org/git/collab-maint/nixnote2.git/tree/debian/).
