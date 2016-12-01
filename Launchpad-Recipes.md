@@ -25,10 +25,17 @@ This is an example of what you might be offered when you first create a recipe. 
 
 #### nixnote2-daily ####
 
+With the current Git Recipe editing GUI you must enter the recipe as
 ```
-# git-build-recipe format 0.4 deb-version  {debversion}-0+{revno}+{revno:packaging}+{time}
+# git-build-recipe format 0.4 deb-version {debversion}-0+{revno}+{revno:packaging}+{time}
+https://git.launchpad.net/nixnote2 master
+merge packaging https://git.launchpad.net/~nixnote/nixnote2/+git/packaging master
+```
+even though it will display it afterwards as 
+```
+# git-build-recipe format 0.4 deb-version {debversion}-0+{revno}+{revno:packaging}+{time}
 lp:nixnote2 master
-merge packaging lp:~nixnote/nixnote2/packaging master
+merge packaging lp:~nixnote/nixnote2/+git/packaging master
 ```
 
 This was the old recipe, now renamed to nixnote2-daily-old
