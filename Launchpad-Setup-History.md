@@ -81,6 +81,7 @@ See [Launchpad Git Mirroring documentation](https://help.launchpad.net/Code/Git#
 
 See also:
 * how to build [Launchpad Git Recipes](https://help.launchpad.net/Packaging/SourceBuilds/Recipes)
+    * this includes important instructions for _disambiguating_ by using the full git URLs for the repos
 * [bug 1084403 explaining the issue](https://bugs.launchpad.net/ubuntu/+source/bzr-git/+bug/1084403)
 
 
@@ -122,6 +123,6 @@ After a few minutes, check the import logs
     * Built Daily: Yes
     * PPA: NixNote2 daily builds
     * Distros: Wily / Vivid
-    * Recipe Text: see [the nixnote recipe page](https://github.com/artmg/nixnote2-packaging/wiki/Launchpad-Recipes]) to know what recipe(s) we currently use
+    * Recipe Text: see [the nixnote recipe page](https://github.com/artmg/nixnote2-packaging/wiki/Launchpad-Recipes) to know what recipe(s) we currently use
 
 After an hour or so (?), check the build logs
