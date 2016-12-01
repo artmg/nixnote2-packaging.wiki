@@ -6,6 +6,15 @@ Recipes are the _smarts_ behind your Release Management. They determine exactly 
 See the end of this page if you want to [learn more](https://github.com/artmg/nixnote2-packaging/wiki/Launchpad-Recipes#Learning_more).
 
 ### the Default Recipe ###
+
+The default recipe for the new Git baumgarr_head repo (once it was made the main repo) was:
+
+```
+# git-build-recipe format 0.4 deb-version {debupstream}-0~{revtime}
+lp:nixnote2 master
+```
+Here is the Old refault recipe for when it was originally created as a Bazaar repo
+
 ```
 # bzr-builder format 0.3 deb-version {debupstream}-0~{revno}
 lp:~nixnote/nixnote2/baumgarr_head
@@ -15,6 +24,15 @@ This is an example of what you might be offered when you first create a recipe. 
 ### our Recipes ###
 
 #### nixnote2-daily ####
+
+```
+# git-build-recipe format 0.4 deb-version  {debversion}-0+{revno}+{revno:packaging}+{time}
+lp:nixnote2 master
+merge packaging lp:~nixnote/nixnote2/packaging master
+```
+
+This was the old recipe, now renamed to nixnote2-daily-old
+
 ```
 # bzr-builder format 0.3 deb-version {debversion}-0+{revno}+{revno:packaging}+{time}
 lp:nixnote2
