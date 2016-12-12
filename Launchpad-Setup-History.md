@@ -72,6 +72,15 @@ When setting up new imports of code projects from Git, you should now check the 
 
 `Target version control system = Git`
 
+When importing the main code repo use Configure Code...
+
+    * https://code.launchpad.net/nixnote2/+configure-code
+    * Git Settings / Import a Git repository hosted somewhere else
+
+And for all others just add a new import
+
+    * https://code.launchpad.net/nixnote2/+new-import
+
 See [Launchpad Git Mirroring documentation](https://help.launchpad.net/Code/Git#Mirroring_repositories_from_other_sites) for more information.
 
 ##### Converting Bzr imports to Git Mirrors
