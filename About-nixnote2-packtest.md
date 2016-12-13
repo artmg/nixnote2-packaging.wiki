@@ -38,7 +38,7 @@ After a few minutes, check the import logs
     * Distros: (accept)
     * Recipe Text: 
 ```
-# git-build-recipe format 0.4 deb-version {debversion}-0+{revno}+{revno:packaging}+{time}
+# git-build-recipe format 0.4 deb-version packtest+{revno:packaging}+{time}
 https://git.launchpad.net/~nixnote/nixnote2 master
 merge packaging https://git.launchpad.net/~nixnote/nixnote2/+git/packtest master
 ```
