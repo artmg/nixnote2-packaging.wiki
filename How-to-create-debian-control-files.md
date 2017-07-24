@@ -2,7 +2,11 @@ This page documents the steps for creating the debian control files required for
 
 NB: perhaps we need to revisit these to use pbuilder for a clean chroot, so that all the dependencies can easily be removed once compiling is complete.
 
-These have been tested on Lubuntu 15.04
+These have been tested on Lubuntu 17.04 and 15.04
+
+## First time setup
+
+These are the steps you need from scratch
 
 ```
 ### set up your computer ###
@@ -37,19 +41,63 @@ git fetch upstream
 git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 
+```
+
+For ideas on improving authentication, like using a personal access token, 
+see [https://github.com/artmg/lubuild/blob/master/help/use/GitHub-source-control.md#authentication]
+
+
+
+## Check and update debian files
+
+Each time you wish to check the debian files are up to date, 
+this is what you can do...
+
+
+```
+### folder names
+FOLDER_FORK=NixNote2.fork
+FOLDER_PACK=NixNote2-Packaging.files
 
 ### update the fork from the upstream ###
 
+cd ../$FOLDER_FORK
+# get the latest upstream
+git fetch upstream
 # sync these upstream commits into the master for this forked repo
 git checkout master
 git merge upstream/master
-# and push these changes back up
+# and push these changes back up to the fork
 git push origin master
 
 
-### now use the 
+### pull the latest packaging files
+
+cd ../$FOLDER_PACK
+# get the latest upstream
+git pull
+
+### check out the differences
+
+cd ..
+diff -y $FOLDER_FORK/changelog.txt               $FOLDER_PACK/debian/changelog
+diff -y $FOLDER_FORK/package_scripts/deb/control $FOLDER_PACK/debian/control
+diff -y $FOLDER_FORK/copyright                   $FOLDER_PACK/debian/copyright
+
+```
+
+Once you have worked out what changes you need to make to the 
+nixnote packaging files:
+
+* edit and save your changes to the files
+* Commit and Push to Github
+* if you're in a hurry:
+	* [initiate the rebuild](https://github.com/artmg/nixnote2-packaging/wiki/How-you-could-help#steps-to-rebuild-manually)
 
 
+## old notes from original creation of files
+
+```
 # dh-make option switches - USED
 # 
 # -p, --packagename  - specify name_version in place of directory name

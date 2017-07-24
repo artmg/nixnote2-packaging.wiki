@@ -23,7 +23,7 @@ Check the changes you wish to make and ensure that you update [the nixnote recip
 Normally, the automatic import and build recipe will perform the rebuild automatically. However if you are in an intense phase of development, you may not want to wait several hours for your changes to percolate through.
 
 * View the **packaging** branch
-    * https://code.launchpad.net/~nixnote/nixnote2/packaging
+    * https://code.launchpad.net/~nixnote/nixnote2/+git/packaging
     * click Import Now
     * wait a minute or three
     * Refresh the page to ensure the most Recent Revisions have appeared 
