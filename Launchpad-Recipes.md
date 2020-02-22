@@ -3,7 +3,7 @@
 
 Recipes are the _smarts_ behind your Release Management. They determine exactly which parts of which source code trees are brought in, and how packages are version controlled as they are pushed out into PPAs.
 
-See the end of this page if you want to [learn more](https://github.com/artmg/nixnote2-packaging/wiki/Launchpad-Recipes#Learning_more).
+See the end of this page if you want to [learn more](#learning-more).
 
 ### the Default Recipe ###
 
